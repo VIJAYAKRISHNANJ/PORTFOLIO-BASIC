@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <!-- Poppins font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+ <header>
+  <div class="logo">Vijay</div>
+
+  <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+  <section id= "home"class="hero">
+    <div class="hero-text">
+      <h1>Hello,<br>I'm <span>Vijay</span><br>Full Stack Developer</h1>
+      <a href="#contact" class="btn">Contact</a>
+       <div class="socials">
+      <i class="ri-linkedin-fill"></i>
+      <i class="ri-github-fill"></i>
+    </div>
+  </div>
+
+  <div class="hero-img">
+    <div class="blob"></div>
+    <img src="images/vijay_image.jpg" alt="Profile">
+    </div>
+  </section>
+  <section class="about" id="about">
+  <h2 class="section-title">About</h2>
+
+  <div class="about-content">
+    <img src="images/vijay_image.jpg" alt="profile" class="about-img">
+
+    <div class="about-text">
+      <h3>I'm Vijay</h3>
+      <p>
+        I am a Full Stack Developer who enjoys building clean and responsive web applications.
+        I love solving real-world problems and continuously improving my skills.
+      </p>
+    </div>
+  </div>
+</section>
+<section class="skills" id="skills">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-container">
+    
+    <div class="skills-left">
+      <h3>Professional Skills</h3>
+      <p>
+        I have hands-on experience in full stack development. I design clean UI,
+        write efficient code, and build responsive, scalable applications.
+      </p>
+
+      <div class="skill">
+        <span>HTML</span>
+        <div class="skill-bar"><div class="fill" style="width: 95%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <span>CSS</span>
+        <div class="skill-bar"><div class="fill" style="width: 85%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <span>JavaScript</span>
+        <div class="skill-bar"><div class="fill" style="width: 65%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <span>UI / UX</span>
+        <div class="skill-bar"><div class="fill" style="width: 80%;"></div></div>
+      </div>
+
+    </div>
+
+    <div class="skills-right">
+      <img src="images/lap.jpg" alt="Skills Image">
+    </div>
+
+  </div>
+</section>
+<section class="work" id="work">
+  <h2 class="section-title">Work</h2>
+
+  <div class="work-gallery">
+    <img src="images/work1.jpg" alt="">
+    <img src="images/work2.jpg" alt="">
+    <img src="images/work3.jpg" alt="">
+    <img src="images/work4.jpg" alt="">
+    <img src="images/work5.jpg" alt="">
+    <img src="images/work6.jpg" alt="">
+  </div>
+</section>
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact</h2>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message" required></textarea>
+    <button type="submit" class="btn-contact">Send</button>
+  </form>
+</section>
+
+
+
+
+</body>
+</html>
